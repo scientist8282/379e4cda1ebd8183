@@ -1,0 +1,354 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.34,0:00:02.20,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:00:02.30,0:00:02.84,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:00:02.94,0:00:03.68,Default,,0,0,0,,>> ♪ I USED TO GO
+Dialogue: 0,0:00:03.77,0:00:04.51,Default,,0,0,0,,TO A HUMAN SCHOOL
+Dialogue: 0,0:00:04.60,0:00:05.72,Default,,0,0,0,,WHERE EVERYONE WAS THE SAME
+Dialogue: 0,0:00:05.82,0:00:07.10,Default,,0,0,0,,NOW I GO TO AN ANIMAL SCHOOL
+Dialogue: 0,0:00:07.19,0:00:08.72,Default,,0,0,0,,'CAUSE LYON'S MY LAST NAME
+Dialogue: 0,0:00:08.82,0:00:10.64,Default,,0,0,0,,MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:10.74,0:00:11.44,Default,,0,0,0,,>> MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:11.54,0:00:13.43,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:13.52,0:00:14.10,Default,,0,0,0,,>> MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:14.19,0:00:14.73,Default,,0,0,0,,>> ♪ BULL SHARK, PORCUPINE
+Dialogue: 0,0:00:14.83,0:00:15.47,Default,,0,0,0,,I DON'T KNOW WHAT
+Dialogue: 0,0:00:15.57,0:00:16.24,Default,,0,0,0,,GOING TO THIS SCHOOL'S
+Dialogue: 0,0:00:16.34,0:00:17.14,Default,,0,0,0,,A PAIN IN THE-- ♪
+Dialogue: 0,0:00:17.23,0:00:17.77,Default,,0,0,0,,>> ADAM!
+Dialogue: 0,0:00:17.87,0:00:18.41,Default,,0,0,0,,>> WHAT?
+Dialogue: 0,0:00:18.51,0:00:19.09,Default,,0,0,0,,I WAS GONNA SAY "NECK."
+Dialogue: 0,0:00:19.18,0:00:19.88,Default,,0,0,0,,>> OH, THAT'S OK, THEN.
+Dialogue: 0,0:00:19.98,0:00:21.48,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:21.58,0:00:22.28,Default,,0,0,0,,>> MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:22.38,0:00:24.20,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:24.30,0:00:25.07,Default,,0,0,0,,>> MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:25.16,0:00:26.92,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:27.01,0:00:27.94,Default,,0,0,0,,>> MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:28.04,0:00:32.64,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:01:06.21,0:01:08.86,Default,,0,0,0,,>> I CAN'T STAND THIS PLACE!
+Dialogue: 0,0:01:08.96,0:01:09.63,Default,,0,0,0,,>> AHH!
+Dialogue: 0,0:01:09.72,0:01:11.67,Default,,0,0,0,,DON'T YOU JUST LOVE THIS PLACE?
+Dialogue: 0,0:01:11.77,0:01:13.37,Default,,0,0,0,,>> NO, I DON'T!
+Dialogue: 0,0:01:13.46,0:01:14.90,Default,,0,0,0,,I'M SICK OF LIVING IN CONSTANT
+Dialogue: 0,0:01:15.00,0:01:15.93,Default,,0,0,0,,FEAR!
+Dialogue: 0,0:01:16.02,0:01:17.04,Default,,0,0,0,,I'M SICK OF NOT KNOWING IF I'M
+Dialogue: 0,0:01:17.14,0:01:18.64,Default,,0,0,0,,GONNA SURVIVE THROUGH LUNCH!
+Dialogue: 0,0:01:18.74,0:01:20.75,Default,,0,0,0,,IN FACT, I'M SICK OF BEING
+Dialogue: 0,0:01:20.85,0:01:21.78,Default,,0,0,0,,LUNCH!
+Dialogue: 0,0:01:21.87,0:01:23.21,Default,,0,0,0,,I'M SICK OF IT!
+Dialogue: 0,0:01:23.31,0:01:24.62,Default,,0,0,0,,I'M SICK, SICK, SICK, SICK,
+Dialogue: 0,0:01:24.72,0:01:29.52,Default,,0,0,0,,SICK, SICK!
+Dialogue: 0,0:01:29.61,0:01:30.67,Default,,0,0,0,,>> WOW.
+Dialogue: 0,0:01:30.76,0:01:31.40,Default,,0,0,0,,YOU BETTER GET YOURSELF TO THE
+Dialogue: 0,0:01:31.49,0:01:32.35,Default,,0,0,0,,NURSE.
+Dialogue: 0,0:01:32.45,0:01:34.40,Default,,0,0,0,,>> HEY, WAIT A MINUTE.
+Dialogue: 0,0:01:34.50,0:01:36.39,Default,,0,0,0,,YOU MIGHT BE ON TO SOMETHING.
+Dialogue: 0,0:01:36.48,0:01:37.28,Default,,0,0,0,,>> YOU'RE SICK?
+Dialogue: 0,0:01:37.37,0:01:37.95,Default,,0,0,0,,WHAT IS IT?
+Dialogue: 0,0:01:38.05,0:01:38.69,Default,,0,0,0,,FLU?
+Dialogue: 0,0:01:38.78,0:01:39.45,Default,,0,0,0,,COLD?
+Dialogue: 0,0:01:39.55,0:01:40.48,Default,,0,0,0,,ALLERGIES?
+Dialogue: 0,0:01:40.57,0:01:43.19,Default,,0,0,0,,>> UH, YEAH.
+Dialogue: 0,0:01:43.29,0:01:44.54,Default,,0,0,0,,THAT'S IT.
+Dialogue: 0,0:01:44.63,0:01:45.85,Default,,0,0,0,,ALLERGIES?
+Dialogue: 0,0:01:45.94,0:01:50.61,Default,,0,0,0,,I'M ALLERGIC TO ALL...
+Dialogue: 0,0:01:50.71,0:01:52.56,Default,,0,0,0,,ALL THE CATS.
+Dialogue: 0,0:01:52.66,0:01:53.84,Default,,0,0,0,,>> I GOT A SHOT FOR THAT.
+Dialogue: 0,0:01:53.93,0:01:54.67,Default,,0,0,0,,>> WAIT!
+Dialogue: 0,0:01:54.76,0:01:57.13,Default,,0,0,0,,I'M ALSO ALLERGIC TO GIRAFFES
+Dialogue: 0,0:01:57.23,0:01:59.85,Default,,0,0,0,,AND HIPPOS AND ALL QUADRUPEDS
+Dialogue: 0,0:01:59.94,0:02:02.40,Default,,0,0,0,,AND REPTILES.
+Dialogue: 0,0:02:02.50,0:02:03.97,Default,,0,0,0,,AND NEEDLES!
+Dialogue: 0,0:02:04.07,0:02:05.16,Default,,0,0,0,,>> WELL, I GOT NOTHING.
+Dialogue: 0,0:02:05.25,0:02:08.74,Default,,0,0,0,,>> I THINK THE ONLY THING TO DO
+Dialogue: 0,0:02:08.83,0:02:10.36,Default,,0,0,0,,IS TRANSFER ME BACK TO MY OLD
+Dialogue: 0,0:02:10.46,0:02:11.71,Default,,0,0,0,,SCHOOL.
+Dialogue: 0,0:02:11.81,0:02:12.70,Default,,0,0,0,,IF YOU COULD JUST SIGN THIS
+Dialogue: 0,0:02:12.80,0:02:14.78,Default,,0,0,0,,RELEASE FORM, I'LL BE ON MY WAY.
+Dialogue: 0,0:02:14.87,0:02:16.50,Default,,0,0,0,,>> MR. LYON, WHAT'S THIS I HEAR
+Dialogue: 0,0:02:16.60,0:02:17.40,Default,,0,0,0,,ABOUT YOU WANTING TO LEAVE
+Dialogue: 0,0:02:17.50,0:02:19.55,Default,,0,0,0,,CHARLES DARWIN MIDDLE SCHOOL?
+Dialogue: 0,0:02:19.64,0:02:21.56,Default,,0,0,0,,WE COULD LOSE DISTRICT FUNDING!
+Dialogue: 0,0:02:21.65,0:02:22.19,Default,,0,0,0,,NO.
+Dialogue: 0,0:02:22.29,0:02:23.28,Default,,0,0,0,,NO.
+Dialogue: 0,0:02:23.38,0:02:24.98,Default,,0,0,0,,I HAVE JUST THE SOLUTION FOR
+Dialogue: 0,0:02:25.07,0:02:28.59,Default,,0,0,0,,YOUR ALLERGIES.
+Dialogue: 0,0:02:28.68,0:02:31.43,Default,,0,0,0,,>> A HYPOALLERGENIC BUBBLE?
+Dialogue: 0,0:02:31.53,0:02:32.75,Default,,0,0,0,,GOOD JOB, ADAM.
+Dialogue: 0,0:02:32.84,0:02:34.15,Default,,0,0,0,,NOBODY'S GONNA WANT TO BEAT YOU
+Dialogue: 0,0:02:34.25,0:02:35.26,Default,,0,0,0,,UP NOW.
+Dialogue: 0,0:02:45.69,0:02:46.41,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:02:53.75,0:02:54.84,Default,,0,0,0,,>> HOW YOU FEELING NOW, SPORT?
+Dialogue: 0,0:02:54.93,0:02:57.46,Default,,0,0,0,,>> JAKE, I'M IN A GIANT BUBBLE!
+Dialogue: 0,0:02:57.55,0:02:58.86,Default,,0,0,0,,>> WOW.
+Dialogue: 0,0:02:58.96,0:03:00.82,Default,,0,0,0,,DON'T YOU JUST LOVE THIS PLACE?
+Dialogue: 0,0:03:00.91,0:03:02.06,Default,,0,0,0,,>> NO!
+Dialogue: 0,0:03:02.15,0:03:03.94,Default,,0,0,0,,I CAN'T BELIEVE WHAT I'VE GOTTEN
+Dialogue: 0,0:03:04.04,0:03:05.10,Default,,0,0,0,,MYSELF INTO.
+Dialogue: 0,0:03:05.19,0:03:06.08,Default,,0,0,0,,YOU'VE GOTTA HELP ME GET OUT OF
+Dialogue: 0,0:03:06.18,0:03:07.01,Default,,0,0,0,,THIS THING.
+Dialogue: 0,0:03:07.11,0:03:08.00,Default,,0,0,0,,>> GET OUT?
+Dialogue: 0,0:03:08.10,0:03:09.44,Default,,0,0,0,,ARE YOU CRAZY?
+Dialogue: 0,0:03:09.54,0:03:10.88,Default,,0,0,0,,FINALLY YOU GOT SOMETHING THAT
+Dialogue: 0,0:03:10.98,0:03:11.68,Default,,0,0,0,,MAKES YOU STAND OUT FROM THE
+Dialogue: 0,0:03:11.78,0:03:12.80,Default,,0,0,0,,CROWD AT THIS SCHOOL.
+Dialogue: 0,0:03:12.90,0:03:14.37,Default,,0,0,0,,>> UH, WHAT ABOUT BEING THE ONLY
+Dialogue: 0,0:03:14.46,0:03:15.48,Default,,0,0,0,,HUMAN?
+Dialogue: 0,0:03:15.58,0:03:16.64,Default,,0,0,0,,>> I MEANT STAND OUT IN A
+Dialogue: 0,0:03:16.73,0:03:17.91,Default,,0,0,0,,POSITIVE WAY.
+Dialogue: 0,0:03:18.01,0:03:19.32,Default,,0,0,0,,SHEESH.
+Dialogue: 0,0:03:19.42,0:03:21.02,Default,,0,0,0,,HEY, EVERYBODY, CHECK OUT ADAM'S
+Dialogue: 0,0:03:21.11,0:03:22.42,Default,,0,0,0,,SWEET NEW BUBBLE.
+Dialogue: 0,0:03:22.52,0:03:23.99,Default,,0,0,0,,ISN'T IT GREAT?
+Dialogue: 0,0:03:24.08,0:03:25.17,Default,,0,0,0,,>> OOH!
+Dialogue: 0,0:03:25.27,0:03:27.13,Default,,0,0,0,,AHH!
+Dialogue: 0,0:03:27.22,0:03:27.96,Default,,0,0,0,,>> WHOA.
+Dialogue: 0,0:03:28.05,0:03:29.11,Default,,0,0,0,,THAT BUBBLE'S, LIKE, THE COOLEST
+Dialogue: 0,0:03:29.20,0:03:30.16,Default,,0,0,0,,THING EVER.
+Dialogue: 0,0:03:30.25,0:03:30.92,Default,,0,0,0,,>> YES.
+Dialogue: 0,0:03:31.02,0:03:32.27,Default,,0,0,0,,AND BY PROPERTY OF ASSOCIATION,
+Dialogue: 0,0:03:32.36,0:03:34.05,Default,,0,0,0,,ADAM IS ALSO COOL.
+Dialogue: 0,0:03:34.15,0:03:35.84,Default,,0,0,0,,>> LET'S HANG OUT WITH ADAM.
+Dialogue: 0,0:03:35.94,0:03:38.82,Default,,0,0,0,,>> [GRUNTING]
+Dialogue: 0,0:03:38.92,0:03:40.33,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:03:40.42,0:03:43.33,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:03:43.43,0:03:44.04,Default,,0,0,0,,>> WOW!
+Dialogue: 0,0:03:44.13,0:03:45.92,Default,,0,0,0,,A BUBBLE-BOY BASKETBALL.
+Dialogue: 0,0:03:46.01,0:03:46.97,Default,,0,0,0,,WHOO-HOO!
+Dialogue: 0,0:03:47.07,0:03:48.73,Default,,0,0,0,,BUBBLE BOY SCORES!
+Dialogue: 0,0:03:48.83,0:03:51.26,Default,,0,0,0,,>> WHOA!
+Dialogue: 0,0:03:51.35,0:03:51.93,Default,,0,0,0,,>> AWESOME!
+Dialogue: 0,0:03:52.02,0:03:52.92,Default,,0,0,0,,A SOCCER BUBBLE.
+Dialogue: 0,0:03:53.02,0:03:55.58,Default,,0,0,0,,>> [GRUNTING]
+Dialogue: 0,0:03:55.67,0:03:57.49,Default,,0,0,0,,>> SCORE FOR BUBBLE DUDE.
+Dialogue: 0,0:03:57.59,0:03:58.29,Default,,0,0,0,,>> BUBBLE!
+Dialogue: 0,0:03:58.39,0:03:59.13,Default,,0,0,0,,BUBBLE!
+Dialogue: 0,0:03:59.22,0:04:00.05,Default,,0,0,0,,BUBBLE!
+Dialogue: 0,0:04:00.14,0:04:01.04,Default,,0,0,0,,BUBBLE!
+Dialogue: 0,0:04:01.14,0:04:01.91,Default,,0,0,0,,BUBBLE!
+Dialogue: 0,0:04:02.00,0:04:04.43,Default,,0,0,0,,BUBBLE!
+Dialogue: 0,0:04:04.52,0:04:05.32,Default,,0,0,0,,>> WOW.
+Dialogue: 0,0:04:05.42,0:04:06.41,Default,,0,0,0,,THAT BUBBLE REALLY WORKED
+Dialogue: 0,0:04:06.51,0:04:07.41,Default,,0,0,0,,WONDERS FOR ADAM.
+Dialogue: 0,0:04:07.50,0:04:08.68,Default,,0,0,0,,HE'S ALL THE RAGE.
+Dialogue: 0,0:04:08.78,0:04:10.44,Default,,0,0,0,,HEY, GUYS, PASS THE BUBBLE OVER
+Dialogue: 0,0:04:10.53,0:04:11.07,Default,,0,0,0,,HERE.
+Dialogue: 0,0:04:11.17,0:04:12.07,Default,,0,0,0,,I WANT TO HIT.
+Dialogue: 0,0:04:12.16,0:04:12.99,Default,,0,0,0,,>> [SCREAMING]
+Dialogue: 0,0:04:13.09,0:04:15.30,Default,,0,0,0,,>> BUBBLE, BUBBLE!
+Dialogue: 0,0:04:15.39,0:04:17.63,Default,,0,0,0,,>> I SAID PASS ME THE BUBBLE.
+Dialogue: 0,0:04:17.73,0:04:18.66,Default,,0,0,0,,>> BUBBLE!
+Dialogue: 0,0:04:18.75,0:04:21.28,Default,,0,0,0,,BUBBLE!
+Dialogue: 0,0:04:21.37,0:04:22.71,Default,,0,0,0,,>> PLEASE PASS THE BUBBLE.
+Dialogue: 0,0:04:22.81,0:04:23.45,Default,,0,0,0,,>> BUBBLE!
+Dialogue: 0,0:04:23.54,0:04:24.37,Default,,0,0,0,,BUBBLE!
+Dialogue: 0,0:04:24.47,0:04:26.39,Default,,0,0,0,,BUBBLE!
+Dialogue: 0,0:04:26.49,0:04:28.82,Default,,0,0,0,,>> HEY, ADAM IS MY FRIEND!
+Dialogue: 0,0:04:28.92,0:04:30.39,Default,,0,0,0,,WHY DON'T Y'ALL GET YOUR OWN
+Dialogue: 0,0:04:30.48,0:04:31.82,Default,,0,0,0,,STUPID BUBBLES?
+Dialogue: 0,0:04:31.92,0:04:33.93,Default,,0,0,0,,>> GREAT IDEA.
+Dialogue: 0,0:04:43.52,0:04:44.53,Default,,0,0,0,,>> EEK!
+Dialogue: 0,0:04:51.36,0:04:52.61,Default,,0,0,0,,>> POPPYCOCKADOODLE.
+Dialogue: 0,0:04:52.70,0:04:53.88,Default,,0,0,0,,WHAT'S ALL THAT RACKET,
+Dialogue: 0,0:04:53.98,0:04:55.04,Default,,0,0,0,,NURSE GAZELLE?
+Dialogue: 0,0:04:55.13,0:04:56.06,Default,,0,0,0,,>> IT'S THE STUDENTS.
+Dialogue: 0,0:04:56.15,0:04:57.53,Default,,0,0,0,,THEY ALL WANT BUBBLES!
+Dialogue: 0,0:04:57.62,0:04:58.90,Default,,0,0,0,,>> THE ENTIRE STUDENT BODY HAS
+Dialogue: 0,0:04:59.00,0:05:00.50,Default,,0,0,0,,ALLERGIES?
+Dialogue: 0,0:05:00.60,0:05:02.07,Default,,0,0,0,,THAT'S HUNDREDS OF LAWSUITS JUST
+Dialogue: 0,0:05:02.16,0:05:03.50,Default,,0,0,0,,WAITING TO HAPPEN.
+Dialogue: 0,0:05:03.60,0:05:04.30,Default,,0,0,0,,>> BUBBLE!
+Dialogue: 0,0:05:04.40,0:05:05.14,Default,,0,0,0,,BUBBLE!
+Dialogue: 0,0:05:05.23,0:05:06.38,Default,,0,0,0,,BUBBLE!
+Dialogue: 0,0:05:06.48,0:05:07.38,Default,,0,0,0,,>> WELL, WHAT ARE YOU WAITING
+Dialogue: 0,0:05:07.47,0:05:08.24,Default,,0,0,0,,FOR, NURSE?
+Dialogue: 0,0:05:08.33,0:05:11.93,Default,,0,0,0,,GIVE THEM WHAT THEY WANT.
+Dialogue: 0,0:05:13.70,0:05:14.31,Default,,0,0,0,,>> WHOA.
+Dialogue: 0,0:05:14.41,0:05:15.69,Default,,0,0,0,,NEAT BUBBLE, INGRID.
+Dialogue: 0,0:05:15.78,0:05:16.61,Default,,0,0,0,,>> THANKS.
+Dialogue: 0,0:05:16.71,0:05:19.71,Default,,0,0,0,,IT MATCHES MY SWEATER...
+Dialogue: 0,0:05:19.81,0:05:22.43,Default,,0,0,0,,AND IT'S STRAWBERRY FLAVORED.
+Dialogue: 0,0:05:22.53,0:05:23.46,Default,,0,0,0,,>> WHOA!
+Dialogue: 0,0:05:23.55,0:05:25.31,Default,,0,0,0,,DOES YOUR BUBBLE HAVE WI-FI?
+Dialogue: 0,0:05:25.40,0:05:26.07,Default,,0,0,0,,>> AFFIRMATIVE.
+Dialogue: 0,0:05:26.17,0:05:27.29,Default,,0,0,0,,ALONG WITH THE WIRELESS INTERNET
+Dialogue: 0,0:05:27.39,0:05:28.48,Default,,0,0,0,,CAPABILITIES, I ADDED A
+Dialogue: 0,0:05:28.57,0:05:30.04,Default,,0,0,0,,REAL-TIME DIGITAL SUSPENSION
+Dialogue: 0,0:05:30.13,0:05:34.59,Default,,0,0,0,,SYSTEM WITH ADJUSTABLE CHASSIS.
+Dialogue: 0,0:05:37.49,0:05:40.94,Default,,0,0,0,,>> MY BUBBLE KEEPS ME COOL.
+Dialogue: 0,0:05:41.04,0:05:41.94,Default,,0,0,0,,>> BAH!
+Dialogue: 0,0:05:42.03,0:05:43.50,Default,,0,0,0,,I'VE BEEN A BUBBLE MY WHOLE LIFE
+Dialogue: 0,0:05:43.59,0:05:48.35,Default,,0,0,0,,BEFORE IT WAS COOL.
+Dialogue: 0,0:05:48.45,0:05:49.73,Default,,0,0,0,,>> MY BUBBLE IS BIG ENOUGH FOR
+Dialogue: 0,0:05:49.83,0:05:52.52,Default,,0,0,0,,ME AND ALL OF MY FRIENDS AND MY
+Dialogue: 0,0:05:52.61,0:05:54.08,Default,,0,0,0,,BOX OF DOUGHNUTS.
+Dialogue: 0,0:05:54.17,0:05:55.39,Default,,0,0,0,,>> OOH, I WANT ONE.
+Dialogue: 0,0:05:55.48,0:05:56.44,Default,,0,0,0,,>> BACK OFF, JOANIE!
+Dialogue: 0,0:05:56.54,0:05:57.41,Default,,0,0,0,,THEY'RE MINE.
+Dialogue: 0,0:05:57.50,0:05:58.17,Default,,0,0,0,,>> GIVE ME IT.
+Dialogue: 0,0:05:58.27,0:05:59.55,Default,,0,0,0,,>> NO!
+Dialogue: 0,0:05:59.64,0:06:00.50,Default,,0,0,0,,>> I WANT A DOUGHNUT.
+Dialogue: 0,0:06:00.60,0:06:03.16,Default,,0,0,0,,>> IF YOU TOUCH THEM, I WILL
+Dialogue: 0,0:06:03.25,0:06:05.58,Default,,0,0,0,,SQUASH YOU!
+Dialogue: 0,0:06:05.68,0:06:06.38,Default,,0,0,0,,>> TOUCH!
+Dialogue: 0,0:06:06.48,0:06:07.28,Default,,0,0,0,,>> THAT'S IT.
+Dialogue: 0,0:06:07.38,0:06:09.97,Default,,0,0,0,,YOU'RE GOING DOWN!
+Dialogue: 0,0:06:19.36,0:06:20.77,Default,,0,0,0,,>> WHAT HAVE I DONE?
+Dialogue: 0,0:06:20.87,0:06:22.60,Default,,0,0,0,,THIS BUBBLE SENSATION HAS NOW
+Dialogue: 0,0:06:22.69,0:06:24.00,Default,,0,0,0,,ALMOST GOTTEN MY BEST FRIEND
+Dialogue: 0,0:06:24.10,0:06:25.60,Default,,0,0,0,,MASSACRED!
+Dialogue: 0,0:06:25.69,0:06:26.55,Default,,0,0,0,,I'M SO SORRY, JAKE.
+Dialogue: 0,0:06:26.65,0:06:27.58,Default,,0,0,0,,WHAT CAN I DO TO MAKE IT UP TO
+Dialogue: 0,0:06:27.68,0:06:28.93,Default,,0,0,0,,YOU?
+Dialogue: 0,0:06:29.02,0:06:32.92,Default,,0,0,0,,>> I HAVE BUT ONE DYING WISH, MY
+Dialogue: 0,0:06:33.02,0:06:33.82,Default,,0,0,0,,FRIEND.
+Dialogue: 0,0:06:33.91,0:06:37.81,Default,,0,0,0,,>> ANYTHING!
+Dialogue: 0,0:06:37.91,0:06:41.71,Default,,0,0,0,,>> I WANT...
+Dialogue: 0,0:06:41.81,0:06:42.35,Default,,0,0,0,,>> YES?
+Dialogue: 0,0:06:42.45,0:06:46.73,Default,,0,0,0,,YES?
+Dialogue: 0,0:06:46.83,0:06:47.69,Default,,0,0,0,,>> A BUBBLE.
+Dialogue: 0,0:06:47.78,0:06:48.45,Default,,0,0,0,,>> A BUBBLE?
+Dialogue: 0,0:06:48.55,0:06:49.67,Default,,0,0,0,,OH, COME ON!
+Dialogue: 0,0:06:49.77,0:06:51.37,Default,,0,0,0,,NOT YOU, TOO!
+Dialogue: 0,0:06:51.46,0:06:56.13,Default,,0,0,0,,>> IF I DON'T GET ONE, I MAY
+Dialogue: 0,0:06:56.22,0:06:59.96,Default,,0,0,0,,D-DIE...
+Dialogue: 0,0:07:00.06,0:07:02.07,Default,,0,0,0,,OF EMBARRASSMENT.
+Dialogue: 0,0:07:02.17,0:07:02.91,Default,,0,0,0,,'CAUSE, YOU KNOW, I'M THE ONLY
+Dialogue: 0,0:07:03.00,0:07:04.18,Default,,0,0,0,,ONE WHO DOESN'T HAVE A BUBBLE.
+Dialogue: 0,0:07:04.28,0:07:04.82,Default,,0,0,0,,>> OK.
+Dialogue: 0,0:07:04.92,0:07:05.62,Default,,0,0,0,,FINE.
+Dialogue: 0,0:07:05.72,0:07:07.26,Default,,0,0,0,,I'LL GET YOU A BUBBLE.
+Dialogue: 0,0:07:07.35,0:07:08.47,Default,,0,0,0,,JEEZ.
+Dialogue: 0,0:07:08.56,0:07:12.27,Default,,0,0,0,,I'M SUCH A CHUMP.
+Dialogue: 0,0:07:12.37,0:07:14.38,Default,,0,0,0,,NURSE GAZELLE, I NEED ANOTHER
+Dialogue: 0,0:07:14.48,0:07:15.50,Default,,0,0,0,,BUBBLE.
+Dialogue: 0,0:07:15.60,0:07:16.24,Default,,0,0,0,,>> WE'RE ALL OUT.
+Dialogue: 0,0:07:16.33,0:07:17.23,Default,,0,0,0,,GO AWAY!
+Dialogue: 0,0:07:17.32,0:07:18.89,Default,,0,0,0,,>> BUT YOU DON'T UNDERSTAND.
+Dialogue: 0,0:07:18.98,0:07:20.48,Default,,0,0,0,,JAKE MIGHT DIE.
+Dialogue: 0,0:07:20.58,0:07:22.53,Default,,0,0,0,,>> OF EMBARRASSMENT 'CAUSE I'M
+Dialogue: 0,0:07:22.63,0:07:23.30,Default,,0,0,0,,THE ONLY ONE WHO DOESN'T HAVE A
+Dialogue: 0,0:07:23.40,0:07:24.30,Default,,0,0,0,,BUBBLE.
+Dialogue: 0,0:07:24.39,0:07:26.15,Default,,0,0,0,,>> OH, OK.
+Dialogue: 0,0:07:26.24,0:07:27.20,Default,,0,0,0,,WAIT.
+Dialogue: 0,0:07:27.30,0:07:31.01,Default,,0,0,0,,I THINK I HAVE A SOLUTION.
+Dialogue: 0,0:07:31.10,0:07:32.22,Default,,0,0,0,,>> SO WHAT DO YOU WANT TO DO
+Dialogue: 0,0:07:32.32,0:07:33.89,Default,,0,0,0,,NOW?
+Dialogue: 0,0:07:33.98,0:07:35.67,Default,,0,0,0,,>> WELL, I HAVE TO GET TO CLASS,
+Dialogue: 0,0:07:35.77,0:07:36.51,Default,,0,0,0,,JAKE.
+Dialogue: 0,0:07:36.60,0:07:41.17,Default,,0,0,0,,>> ME, TOO.
+Dialogue: 0,0:07:41.33,0:07:44.56,Default,,0,0,0,,>> I HAVE TO GET TO CLASS, JAKE!
+Dialogue: 0,0:07:44.66,0:07:46.24,Default,,0,0,0,,>> ME, TOO!
+Dialogue: 0,0:07:49.71,0:07:50.86,Default,,0,0,0,,>> KNOCK IT OFF.
+Dialogue: 0,0:07:50.95,0:07:52.04,Default,,0,0,0,,>> YOU KNOCK IT OFF.
+Dialogue: 0,0:07:52.14,0:07:52.97,Default,,0,0,0,,>> I'M SERIOUS!
+Dialogue: 0,0:07:53.06,0:07:54.05,Default,,0,0,0,,>> SO AM I.
+Dialogue: 0,0:07:54.15,0:07:54.89,Default,,0,0,0,,>> WELL, THEN, I GUESS WE'RE NOT
+Dialogue: 0,0:07:54.98,0:07:55.84,Default,,0,0,0,,GOING ANYWHERE.
+Dialogue: 0,0:07:55.94,0:07:57.22,Default,,0,0,0,,>> FINE BY ME.
+Dialogue: 0,0:07:57.31,0:07:57.85,Default,,0,0,0,,>> FINE.
+Dialogue: 0,0:07:57.95,0:07:58.49,Default,,0,0,0,,>> FINE.
+Dialogue: 0,0:07:58.59,0:07:59.13,Default,,0,0,0,,>> FINE.
+Dialogue: 0,0:07:59.23,0:07:59.77,Default,,0,0,0,,>> FINE.
+Dialogue: 0,0:07:59.87,0:08:00.61,Default,,0,0,0,,>> FINE.
+Dialogue: 0,0:08:00.70,0:08:01.24,Default,,0,0,0,,>> FINE.
+Dialogue: 0,0:08:01.34,0:08:05.15,Default,,0,0,0,,>> FINE.
+Dialogue: 0,0:08:05.24,0:08:06.33,Default,,0,0,0,,>> [YAWNING]
+Dialogue: 0,0:08:06.43,0:08:07.13,Default,,0,0,0,,FINE.
+Dialogue: 0,0:08:07.22,0:08:08.95,Default,,0,0,0,,>> FINE.
+Dialogue: 0,0:08:09.05,0:08:11.96,Default,,0,0,0,,>> [SNORING]
+Dialogue: 0,0:08:12.05,0:08:13.52,Default,,0,0,0,,FINE, FINE, FINE, FINE, FINE,
+Dialogue: 0,0:08:13.62,0:08:17.74,Default,,0,0,0,,FINE.
+Dialogue: 0,0:08:17.84,0:08:18.99,Default,,0,0,0,,>> FINE.
+Dialogue: 0,0:08:25.22,0:08:26.95,Default,,0,0,0,,>> [CROWING]
+Dialogue: 0,0:08:37.08,0:08:39.41,Default,,0,0,0,,>> [BURPS]
+Dialogue: 0,0:08:39.51,0:08:41.37,Default,,0,0,0,,>> JAKE, WHAT ARE YOU DOING?
+Dialogue: 0,0:08:41.46,0:08:42.68,Default,,0,0,0,,>> TRYING TO GET YOU OUT OF MY
+Dialogue: 0,0:08:42.77,0:08:43.51,Default,,0,0,0,,BUBBLE.
+Dialogue: 0,0:08:43.60,0:08:45.14,Default,,0,0,0,,>> IT'S MY BUBBLE, AND IT'S
+Dialogue: 0,0:08:45.23,0:08:46.09,Default,,0,0,0,,GOING TO TAKE A LOT MORE THAN
+Dialogue: 0,0:08:46.19,0:08:47.89,Default,,0,0,0,,BURPING TO GET ME OUT.
+Dialogue: 0,0:08:47.98,0:08:49.68,Default,,0,0,0,,>> OH, I THINK I CATCH YOUR
+Dialogue: 0,0:08:49.77,0:08:50.86,Default,,0,0,0,,DRIFT.
+Dialogue: 0,0:08:50.96,0:08:54.77,Default,,0,0,0,,NOW CATCH MINE.
+Dialogue: 0,0:08:54.86,0:08:55.72,Default,,0,0,0,,>> NO!
+Dialogue: 0,0:09:01.57,0:09:04.13,Default,,0,0,0,,>> [FARTS]
+Dialogue: 0,0:09:04.22,0:09:04.99,Default,,0,0,0,,WHOO-HOO!
+Dialogue: 0,0:09:05.09,0:09:05.86,Default,,0,0,0,,I WIN!
+Dialogue: 0,0:09:05.95,0:09:07.23,Default,,0,0,0,,>> NICE TRY, JAKE.
+Dialogue: 0,0:09:07.32,0:09:08.15,Default,,0,0,0,,BUT I'M STILL NOT GOING
+Dialogue: 0,0:09:08.25,0:09:09.59,Default,,0,0,0,,ANYWHERE.
+Dialogue: 0,0:09:09.69,0:09:13.11,Default,,0,0,0,,AH-CHOO!
+Dialogue: 0,0:09:13.21,0:09:14.78,Default,,0,0,0,,>> NICE TRY YOURSELF.
+Dialogue: 0,0:09:14.87,0:09:17.17,Default,,0,0,0,,BUT THAT'S SNOT GONNA GET ME OUT
+Dialogue: 0,0:09:17.27,0:09:18.74,Default,,0,0,0,,OF HERE.
+Dialogue: 0,0:09:18.83,0:09:21.74,Default,,0,0,0,,>> AH-CHOO!
+Dialogue: 0,0:09:21.84,0:09:22.67,Default,,0,0,0,,>> STOP IT.
+Dialogue: 0,0:09:22.77,0:09:24.59,Default,,0,0,0,,>> AH-CHOO!
+Dialogue: 0,0:09:24.68,0:09:26.44,Default,,0,0,0,,>> I SAID STOP IT.
+Dialogue: 0,0:09:26.54,0:09:27.21,Default,,0,0,0,,>> AH--
+Dialogue: 0,0:09:27.30,0:09:28.16,Default,,0,0,0,,>> STOP--
+Dialogue: 0,0:09:28.26,0:09:29.41,Default,,0,0,0,,>> CHOO!
+Dialogue: 0,0:09:29.51,0:09:30.41,Default,,0,0,0,,>> IT!
+Dialogue: 0,0:09:30.50,0:09:31.78,Default,,0,0,0,,>> I'M NOT SNEEZING ON PURPOSE,
+Dialogue: 0,0:09:31.88,0:09:32.74,Default,,0,0,0,,JAKE.
+Dialogue: 0,0:09:32.84,0:09:33.74,Default,,0,0,0,,I THINK I'M--
+Dialogue: 0,0:09:33.83,0:09:35.21,Default,,0,0,0,,AH-CHOO!
+Dialogue: 0,0:09:35.30,0:09:37.03,Default,,0,0,0,,ALLERGIC TO YOU.
+Dialogue: 0,0:09:37.12,0:09:37.86,Default,,0,0,0,,>> I CAN'T BREATHE.
+Dialogue: 0,0:09:37.95,0:09:40.38,Default,,0,0,0,,I NEED NURSE GAZELLE.
+Dialogue: 0,0:09:40.48,0:09:43.01,Default,,0,0,0,,>> SO DO I.
+Dialogue: 0,0:09:43.10,0:09:44.99,Default,,0,0,0,,NURSE GAZELLE!
+Dialogue: 0,0:09:45.08,0:09:46.36,Default,,0,0,0,,>> WHAT NOW?
+Dialogue: 0,0:09:46.45,0:09:47.79,Default,,0,0,0,,>> ADAM'S ALLERGIC TO MONKEYS.
+Dialogue: 0,0:09:47.89,0:09:49.27,Default,,0,0,0,,MAKE HIM GET OUT OF THIS BUBBLE.
+Dialogue: 0,0:09:49.36,0:09:50.51,Default,,0,0,0,,>> SURE.
+Dialogue: 0,0:09:50.61,0:09:51.28,Default,,0,0,0,,JUST LIKE HE WAS ALLERGIC TO
+Dialogue: 0,0:09:51.38,0:09:53.71,Default,,0,0,0,,LIONS AND GIRAFFES AND HIPPOS
+Dialogue: 0,0:09:53.81,0:09:55.28,Default,,0,0,0,,AND ALL QUADRUPEDS AND--
+Dialogue: 0,0:09:55.37,0:09:56.97,Default,,0,0,0,,>> ACTUALLY, THE TRUTH IS I
+Dialogue: 0,0:09:57.07,0:09:57.97,Default,,0,0,0,,LIED.
+Dialogue: 0,0:09:58.06,0:09:58.92,Default,,0,0,0,,I'M NOT REALLY ALLERGIC TO ALL
+Dialogue: 0,0:09:59.02,0:10:01.20,Default,,0,0,0,,THOSE ANIMALS, BUT I THINK I AM
+Dialogue: 0,0:10:01.29,0:10:02.54,Default,,0,0,0,,ALLERGIC TO JAKE.
+Dialogue: 0,0:10:02.63,0:10:03.72,Default,,0,0,0,,OR I DON'T KNOW.
+Dialogue: 0,0:10:03.81,0:10:04.51,Default,,0,0,0,,MAYBE I'M ALLERGIC TO THE
+Dialogue: 0,0:10:04.61,0:10:05.47,Default,,0,0,0,,BUBBLE.
+Dialogue: 0,0:10:05.57,0:10:06.56,Default,,0,0,0,,>> MR. LYON'S ALLERGIC
+Dialogue: 0,0:10:06.66,0:10:07.78,Default,,0,0,0,,TO BUBBLES?
+Dialogue: 0,0:10:07.87,0:10:09.47,Default,,0,0,0,,WELL, GET HIM OUT OF THERE.
+Dialogue: 0,0:10:09.57,0:10:10.24,Default,,0,0,0,,PUT HIM BACK WITH THE OTHER
+Dialogue: 0,0:10:10.33,0:10:11.42,Default,,0,0,0,,ANIMALS WHO ARE ALLERGIC TO
+Dialogue: 0,0:10:11.52,0:10:15.10,Default,,0,0,0,,BUBBLES.
+Dialogue: 0,0:10:15.19,0:10:16.08,Default,,0,0,0,,>> OOPS!
+Dialogue: 0,0:10:16.18,0:10:17.76,Default,,0,0,0,,SORRY, P.F.
+Dialogue: 0,0:10:26.67,0:10:28.81,Default,,0,0,0,,>> [SCREAMING]
+Dialogue: 0,0:10:28.91,0:10:30.29,Default,,0,0,0,,JAKE, OPEN UP!
+Dialogue: 0,0:10:30.38,0:10:33.58,Default,,0,0,0,,OPEN UP!
+Dialogue: 0,0:10:33.73,0:10:34.45,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:10:40.57,0:10:41.50,Default,,0,0,0,,>> JEEZ.
+Dialogue: 0,0:10:41.60,0:10:42.78,Default,,0,0,0,,THAT WAS CLOSE.
+Dialogue: 0,0:10:42.88,0:10:44.03,Default,,0,0,0,,THANKS, JAKE.
+Dialogue: 0,0:10:44.12,0:10:45.94,Default,,0,0,0,,STILL BEST BUDS?
+Dialogue: 0,0:10:46.04,0:10:47.67,Default,,0,0,0,,>> [BURPS]
+Dialogue: 0,0:10:47.77,0:10:48.86,Default,,0,0,0,,>> OH, MY GOODNESS.
+Dialogue: 0,0:10:48.95,0:10:50.77,Default,,0,0,0,,YOU GUYS ARE STILL IN A BUBBLE?
+Dialogue: 0,0:10:50.87,0:10:53.08,Default,,0,0,0,,THAT IS, LIKE, SO OLD SCHOOL.
+Dialogue: 0,0:10:53.17,0:10:54.07,Default,,0,0,0,,>> I HATE TO BURST Y'ALL'S
+Dialogue: 0,0:10:54.16,0:10:58.76,Default,,0,0,0,,BUBBLE, BUT IT'S ALL CANOES NOW.
+Dialogue: 0,0:11:00.87,0:11:02.34,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:11:02.44,0:11:03.98,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:11:04.07,0:11:05.54,Default,,0,0,0,,[CAPTIONED BY THE NATIONAL
+Dialogue: 0,0:11:05.64,0:11:06.60,Default,,0,0,0,,CAPTIONING INSTITUTE
